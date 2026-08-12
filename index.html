@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday, Sujal 🎂</title>
+<style>
+:root{--bg:#070a12;--card:#101827;--blue:#60a5fa;--text:#f8fafc;--muted:#b6c0d1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+section{min-height:100vh;padding:72px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hero{background:radial-gradient(circle at 50% 35%,#172554 0,#070a12 65%)}
+.tag{letter-spacing:4px;color:var(--blue);font-size:12px;font-weight:700}
+h1{font-size:clamp(46px,11vw,96px);line-height:.95;margin:18px 0}
+h2{font-size:clamp(30px,6vw,50px);margin:12px 0 20px}
+p{max-width:720px;line-height:1.8;color:var(--muted)}
+button{border:0;border-radius:999px;padding:14px 24px;background:#2563eb;color:#fff;font-weight:700;font-size:16px;cursor:pointer;margin:12px}
+button.secondary{background:#182235;border:1px solid #30415f}
+.emoji{font-size:64px;animation:bob 1.7s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(3deg)}}
+.gallery{background:#0b101b}
+.grid{width:min(1050px,100%);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:28px}
+.card{height:230px;border-radius:18px;overflow:hidden;background:#121b2b;border:1px solid #253550}
+.card img{width:100%;height:100%;object-fit:cover;transition:.35s}.card img:hover{transform:scale(1.06)}
+.stats{width:min(700px,100%);text-align:left}.stat{margin:18px 0}.bar{height:10px;background:#1e293b;border-radius:20px;margin-top:7px}.fill{height:100%;background:#3b82f6;border-radius:20px}
+.letter{background:radial-gradient(circle at 50% 15%,#12244a,#070a12 65%)}
+.letterbox{width:min(760px,100%);background:#0e1626;border:1px solid #294777;border-radius:24px;padding:28px;text-align:left;box-shadow:0 20px 60px #0006}
+.letterbox p{max-width:none}.final{background:radial-gradient(circle,#172554,#070a12 68%)}
+#surprise{display:none;font-size:19px;max-width:700px;line-height:1.8;margin-top:22px}
+.note{font-size:13px;color:#7f8ba1;margin-top:14px}
+.confetti{position:fixed;top:-30px;font-size:22px;z-index:99;animation:fall 4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+audio{display:none}
+footer{padding:24px;text-align:center;color:#667085;background:#05070c;font-size:13px}
+</style>
+</head>
+<body>
+
+<audio id="music" loop preload="auto">
+  <!-- Put your own audio file named music.mp3 in this folder to enable the music button. -->
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+  <div class="emoji">🎂</div>
+  <div class="tag">🚨 TOP SECRET BIRTHDAY FILE 🚨</div>
+  <h1>SUJAL<br>PAREKH</h1>
+  <p>WARNING: excessive friendship, terrible jokes, questionable decisions and a suspicious amount of memories ahead. 😂</p>
+  <button onclick="go()">ENTER IF YOU DARE 👀</button>
+  <button class="secondary" onclick="toggleMusic()">🎵 Play Music</button>
+  <div class="note">Music tip: use a song you already have permission to use. The site is set up for a local music.mp3 file.</div>
+</section>
+
+<section>
+  <div class="emoji">🥳</div>
+  <h2>HAPPY BIRTHDAY, SUJAL! 🎉</h2>
+  <p>Another year older… and somehow still the same idiot. 😂<br><br>
+  But seriously, I'm really glad you're my best friend. 🫶🏻</p>
+</section>
+
+<section class="gallery">
+  <div class="tag">THE CHAOS ARCHIVE • 10 MEMORIES</div>
+  <h2>Proof We Actually Exist 📸</h2>
+  <p>Ten pictures. Hundreds of memories. Zero explanation for half of them. 😂</p>
+  <div class="grid">
+    <div class="card"><img src="photo1.jpg" alt="Memory 1"></div>
+    <div class="card"><img src="photo2.jpg" alt="Memory 2"></div>
+    <div class="card"><img src="photo3.jpg" alt="Memory 3"></div>
+    <div class="card"><img src="photo4.jpg" alt="Memory 4"></div>
+    <div class="card"><img src="photo5.jpg" alt="Memory 5"></div>
+    <div class="card"><img src="photo6.jpg" alt="Memory 6"></div>
+    <div class="card"><img src="photo7.jpg" alt="Memory 7"></div>
+    <div class="card"><img src="photo8.jpg" alt="Memory 8"></div>
+    <div class="card"><img src="photo9.jpg" alt="Memory 9"></div>
+    <div class="card"><img src="photo10.jpg" alt="Memory 10"></div>
+  </div>
+</section>
+
+<section>
+  <div class="tag">OFFICIAL BESTIE REPORT</div>
+  <h2>SUJAL STATISTICS 😂</h2>
+  <div class="stats">
+    <div class="stat">Annoying — 100%<div class="bar"><div class="fill" style="width:100%"></div></div></div>
+    <div class="stat">Funny — 95%<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+    <div class="stat">Random — 100%<div class="bar"><div class="fill" style="width:100%"></div></div></div>
+    <div class="stat">Trustworthy — 100%<div class="bar"><div class="fill" style="width:100%"></div></div></div>
+    <div class="stat">Ability to irritate me — ∞%<div class="bar"><div class="fill" style="width:100%"></div></div></div>
+  </div>
+</section>
+
+<section class="letter">
+  <div class="tag">OKAY, SERIOUSLY NOW 🥹</div>
+  <h2>A Letter For You 💌</h2>
+  <div class="letterbox">
+    <p>Dear Sujal,</p>
+    <p>Happy Birthday to one of the most important people in my life. ❤️</p>
+    <p>I honestly don't know how we went from being two people who probably didn't expect to become this close, to having so many memories, jokes, arguments and completely random conversations.</p>
+    <p>Our friendship is honestly a little crazy. 😂 We can go from laughing over the dumbest thing to having genuinely meaningful conversations, and somehow both feel completely normal.</p>
+    <p>Thank you for being there through the good days, the weird days and the days when everything just feels a little too much.</p>
+    <p>I hope this new year of your life brings you happiness, success, peace and lots of reasons to smile. And obviously, enough patience to deal with me. 😂</p>
+    <p>No matter how much we annoy each other, I genuinely hope our friendship stays one of those things we can always look back on and smile about.</p>
+    <p>Stay the same crazy, funny and genuinely good person you are. And never forget that you have a bestie who is always going to cheer for you. 🫶🏻</p>
+    <p>Happy Birthday once again, Sujal. 🎂✨</p>
+    <p>— Your permanently annoying bestie 😂❤️</p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="emoji">🎁</div>
+  <h2>One Last Thing…</h2>
+  <p>You've made it this far, so obviously there has to be one final surprise.</p>
+  <button onclick="surprise()">DON'T CLICK THIS 👀</button>
+  <div id="surprise">🎉 HAPPY BIRTHDAY, IDIOT! 🎉<br><br>
+  Out of all the people I could have met, I'm genuinely grateful that life gave me you as my best friend.<br><br>
+  Here's to more laughs, more memories, more stupid conversations and MANY more birthdays. 😂❤️<br><br>
+  <strong>Stay happy. Stay crazy. Stay YOU. 🫶🏻</strong></div>
+</section>
+
+<footer>Made with chaos, friendship & a little emotional damage 😂❤️</footer>
+
+<script>
+function go(){document.querySelector('.gallery').scrollIntoView({behavior:'smooth'});confetti()}
+function surprise(){document.getElementById('surprise').style.display='block';confetti()}
+function toggleMusic(){
+  const m=document.getElementById('music');
+  if(!m.src || m.src.endsWith('/music.mp3')){}
+  if(m.paused){m.play().catch(()=>alert('Add your music file as music.mp3 in the same folder first.'))}
+  else m.pause();
+}
+function confetti(){
+  const e=['🎉','🎈','✨','🎂','🥳','💙'];
+  for(let i=0;i<35;i++){
+    let c=document.createElement('div'); c.className='confetti';
+    c.textContent=e[Math.floor(Math.random()*e.length)];
+    c.style.left=Math.random()*100+'vw';
+    c.style.animationDuration=(3+Math.random()*2)+'s';
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),5000);
+  }
+}
+</script>
+</body>
+</html>
